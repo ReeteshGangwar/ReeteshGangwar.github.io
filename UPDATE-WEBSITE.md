@@ -51,6 +51,21 @@ Announce: No
 
 ## Examples — copy only the one you need
 
+```update
+Type: Talk
+Title: Quantum Gates, Quantum Circuits and Circuit Model
+Date: 2026-11-24
+Event: AICTE ATAL Faculty Development Programme “Practical Quantum Computing with Qiskit: From Fundamentals to Real Quantum Circuit Execution”, Siddharth Institute of Engineering & Technology (Autonomous), Puttur (Session 3)
+Kind: FDP lecture
+```
+
+```update
+Type: Talk
+Title: Installing Python, Qiskit, IBM Quantum Platform and Development Environment (Hands-on)
+Date: 2026-11-24
+Event: AICTE ATAL Faculty Development Programme “Practical Quantum Computing with Qiskit: From Fundamentals to Real Quantum Circuit Execution”, Siddharth Institute of Engineering & Technology (Autonomous), Puttur (Session 4)
+Kind: FDP lecture
+```
 ### News (homepage and full news archive)
 
 ```example
