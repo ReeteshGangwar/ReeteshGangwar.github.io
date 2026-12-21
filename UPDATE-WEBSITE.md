@@ -14,7 +14,42 @@ Your existing website content is preserved separately; updates are applied to it
 ## Active updates
 
 <!-- Paste your completed update blocks below this line. -->
+```update
+Type: Talk
+ID: icpp-2026-invited-talk
+Title: Optical Diagnostics for Energy-Efficient Nonthermal Atmospheric-Pressure Plasma Reactors for Various Applications
+Date: 2026-12-06
+EndDate: 2026-12-11
+Event: 22nd International Congress on Plasma Physics (ICPP 2026), organised by TIFR Hyderabad & IIT Delhi, Hyderabad, India
+Kind: Invited talk
+```
 
+```update
+Type: Talk
+ID: fdp-oes-ml-2026-12-10
+Title: Optical Emission Spectroscopy: From Physics-Based Diagnostics to Machine Learning
+Date: 2026-12-10
+Event: Department of Physics, KL University, Andhra Pradesh, India (with KL Academic Staff College and MRSI, Mumbai)
+Kind: FDP lecture
+```
+
+```update
+Type: Talk
+ID: cofha-2026-invited-talk
+Title: Time-resolved and integrated optical diagnostics for developing efficient nonthermal atmospheric-pressure plasma reactors for agriculture and food-processing applications
+Date: 2026-12-15
+Event: 3rd International Workshop on Cold Plasma & Pulsed Power Technologies for Food, Health & Agriculture (COFHA-2026), NECTAR, Shillong, Meghalaya, India.
+Kind: Invited talk
+```
+
+```update
+Type: Page
+ID: home-lab-showcase-video
+Page: index
+Find: <section class="conference-feature" aria-labelledby="plasma-2025-title">
+Replace: <section class="conference-feature" aria-labelledby="lab-video-title"><p class="eyebrow">FROM THE LAB</p><h2 id="lab-video-title">Plasma Processing Lab: from optical diagnostics to field-ready systems</h2><video controls muted playsinline preload="none" poster="assets/media/lab-showcase-poster.webp" width="1280" height="720" style="width:100%;height:auto;display:block;border-radius:6px;background:#0e1c30"><source src="assets/media/lab-showcase.mp4" type="video/mp4">Your browser cannot play this video. <a href="assets/media/lab-showcase.mp4">Download the video</a>.</video><p style="margin:12px 0 0">Plasma sources, food-safety reactors and plasma-activated water for agriculture · 1 min 45 s</p></section>
+  <section class="conference-feature" aria-labelledby="plasma-2025-title">
+```
 ```update
 Type: Publication
 ID: falling-film-plasma-uv-2026
