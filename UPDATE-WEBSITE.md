@@ -20,7 +20,7 @@ ID: icpp-2026-invited-talk
 Title: Optical Diagnostics for Energy-Efficient Nonthermal Atmospheric-Pressure Plasma Reactors for Various Applications
 Date: 2026-12-06
 EndDate: 2026-12-11
-Event: 22nd International Congress on Plasma Physics (ICPP 2026), organised by TIFR Hyderabad & IIT Delhi, Hyderabad, India
+Event:  22nd International Congress on Plasma Physics (ICPP 2026), organised by TIFR Hyderabad & IIT Delhi, Hyderabad, India, 6–11 December 2026.
 Kind: Invited talk
 ```
 
@@ -38,7 +38,7 @@ Type: Talk
 ID: cofha-2026-invited-talk
 Title: Time-resolved and integrated optical diagnostics for developing efficient nonthermal atmospheric-pressure plasma reactors for agriculture and food-processing applications
 Date: 2026-12-15
-Event: 3rd International Workshop on Cold Plasma & Pulsed Power Technologies for Food, Health & Agriculture (COFHA-2026), NECTAR, Shillong, Meghalaya, India.
+Event:  3rd International Workshop on Cold Plasma & Pulsed Power Technologies for Food, Health & Agriculture (COFHA-2026), NECTAR, Shillong, Meghalaya, India, 14–15 December 2026.
 Kind: Invited talk
 ```
 
