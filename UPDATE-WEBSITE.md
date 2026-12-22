@@ -99,6 +99,38 @@ Event: AICTE ATAL Faculty Development Programme “Practical Quantum Computing w
 Kind: FDP lecture
 ```
 
+```update
+Type: Page
+ID: scholar-link-home
+Page: index
+Find: https://scholar.google.co.in/citations?user=r6HvPAsAAAAJ&hl=en
+Replace: https://scholar.google.com/citations?user=N4mJDmMAAAAJ&hl=en
+```
+
+```update
+Type: Page
+ID: scholar-link-contact
+Page: contact
+Find: https://scholar.google.co.in/citations?user=r6HvPAsAAAAJ&hl=en
+Replace: https://scholar.google.com/citations?user=N4mJDmMAAAAJ&hl=en
+```
+
+```update
+Type: Page
+ID: scholar-link-publications-top
+Page: publications
+Find: [Google Scholar](https://scholar.google.co.in/citations?user=r6HvPAsAAAAJ&hl=en)
+Replace: [Google Scholar](https://scholar.google.com/citations?user=N4mJDmMAAAAJ&hl=en)
+```
+
+```update
+Type: Page
+ID: scholar-link-publications-bottom
+Page: publications
+Find: [**Google Scholar profile**](https://scholar.google.co.in/citations?user=r6HvPAsAAAAJ&hl=en)
+Replace: [**Google Scholar profile**](https://scholar.google.com/citations?user=N4mJDmMAAAAJ&hl=en)
+```
+
 ## Examples — copy only the one you need
 
 
